@@ -36,7 +36,7 @@ export function Loader({ onDone }: { onDone: () => void }) {
           <g key={x}>
             <clipPath id={`letter-${i}`}><rect x={x} width={width} height="387" /></clipPath>
             <g className="letter" style={{ animationDelay: `${650 + i * 90}ms` }}>
-              <image href="/shine-letters.png" width="1210" height="387" clipPath={`url(#letter-${i})`} />
+              <image href={`${import.meta.env.BASE_URL}shine-letters.png`} width="1210" height="387" clipPath={`url(#letter-${i})`} />
             </g>
           </g>
         ))}

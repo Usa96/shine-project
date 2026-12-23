@@ -68,7 +68,7 @@ export function App() {
         <>
           <a className="skip" href="#main">Skip to content</a>
           <header>
-            <Link to="/"><img src="/shine-logo.png" alt="SHINE home" width="1210" height="387" /></Link>
+            <Link to="/"><img src={`${import.meta.env.BASE_URL}shine-logo.png`} alt="SHINE home" width="1210" height="387" /></Link>
             <nav aria-label="Main">
               {audiences.map(({ id, label }) => <NavLink key={id} to={`/for/${id}`}>{label}</NavLink>)}
               <NavLink to="/stories" className="stories">Student stories</NavLink>

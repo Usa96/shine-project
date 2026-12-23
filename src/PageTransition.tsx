@@ -24,7 +24,7 @@ export function PageTransition() {
       const box = link!.getBoundingClientRect()
       const keyboard = e.detail === 0
       setFrom({
-        path,
+        path: path.slice(import.meta.env.BASE_URL.length - 1), // the router adds the base back
         x: keyboard ? box.x + box.width / 2 : e.clientX,
         y: keyboard ? box.y + box.height / 2 : e.clientY,
       })
